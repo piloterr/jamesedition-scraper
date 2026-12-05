@@ -164,13 +164,13 @@ Example response from the API reference, abridged — real values depend on the 
 | `price` | integer |  |
 | `specs` | string[] |  |
 | `title` | string |  |
-| `lot_sqm` | object |  |
+| `lot_sqm` | null |  |
 | `bedrooms` | integer |  |
 | `currency` | string |  |
 | `location` | string |  |
 | `bathrooms` | integer |  |
 | `description` | string |  |
-| `lot_display` | object |  |
+| `lot_display` | null |  |
 | `interior_sqm` | integer |  |
 | `price_display` | string |  |
 | `interior_display` | string |  |
